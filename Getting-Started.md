@@ -18,4 +18,29 @@ Extract these to a directory of your choice for these examples the directories a
 
 ## Development Environment
 Before we begin compiling, we should get a few environment variables set up. You can either do this via a batch script or via the gui. We will cover both.
+
 ### Batch Script
+TODO: Batch Script
+
+### User Environment Variables
+In windows if you would like these environment variables to be set for your user profile so you do not have to launch Visual Studio via a batch script, you can set them by going to...
+1. Open My PC (Or Computer)
+2. Right click and click on Properties
+3. Click on the option for Advanced System Settings (You will need elevation)
+4. Click on the Environment Variables button
+5. Click the New... button under User variables for USERNAME
+6. Enter these combinations
+
+* Variable: BOOST160_DIR Value: P:\boost_1_60
+
+* Variable: CEF3_DIR Value: P:\cef3\cef_binary_3.2526.1366.g8617e7c_windows32
+
+* Variable: CPPNETLIB_DIR Value: P:\netcpplib
+
+## Compiling the dependencies
+Run cmake-gui and it should have two text boxes near the top, one for location of source code, and output for build.
+
+### Statically compiling CEF
+Set the source location to where you extracted CEF source code too. (Ex. P:\cef3\cef_binary_3.2526.1366.g8617e7c_windows32)
+
+Set the build path to the location where you extracted the CEF source code to while adding "/build" without quotes. If a message comes up asking if you would like to create the directory if it doesn't exist, click yes. Click configure, when you do that a box should pop up. Select Visual Studio 2015 or MSVC14 (They are the same thing). If no errors happen click the generate button.
