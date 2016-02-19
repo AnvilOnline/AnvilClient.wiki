@@ -24,11 +24,17 @@ TODO: Batch Script
 
 ### User Environment Variables
 In windows if you would like these environment variables to be set for your user profile so you do not have to launch Visual Studio via a batch script, you can set them by going to...
+
 1. Open My PC (Or Computer)
+
 2. Right click and click on Properties
+
 3. Click on the option for Advanced System Settings (You will need elevation)
+
 4. Click on the Environment Variables button
+
 5. Click the New... button under User variables for USERNAME
+
 6. Enter these combinations
 
 * Variable: BOOST160_DIR Value: P:\boost_1_60
