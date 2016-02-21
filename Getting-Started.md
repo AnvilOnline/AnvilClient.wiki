@@ -50,3 +50,38 @@ Run cmake-gui and it should have two text boxes near the top, one for location o
 Set the source location to where you extracted CEF source code too. (Ex. P:\cef3\cef_binary_3.2526.1366.g8617e7c_windows32)
 
 Set the build path to the location where you extracted the CEF source code to while adding "/build" without quotes. If a message comes up asking if you would like to create the directory if it doesn't exist, click yes. Click configure, when you do that a box should pop up. Select Visual Studio 2015 or MSVC14 (They are the same thing). If no errors happen click the generate button.
+
+CMake should finished successfully, if not try to resolve the issues or request to edit the wiki to correct it.
+
+Navigate to the /build directory that got created in the cef directory and open cef.sln. Once it opens it should build without issue, ensure that it is set to build both Debug and Release binaries (if you plan on building both for Anvil). Once building finishes you should have binaries and library files in the /Debug and /Release directories.
+
+### Statically compiling net-cpplib
+Open CMake again and go to where you extracted the net-cpplib. For this example I have mine extracted to P:\netcpplib. Set the project source to where it was extracted (ex. P:\netcpplib) and the build directory to a build directory (ex. P:\netcpplib\build).
+
+Click Add Entry.
+
+Set the name to be "BOOST_ROOT" without quotations and change the type to PATH.
+
+Set the path to where you have boost extracted in my case it is P:\boost_1_60
+
+Click Add Entry again.
+
+Set the name to be "BOOST_INCLUDEDIR" without quotations and change the file type to PATH.
+
+I set the path to P:\boost_1_60\boost
+
+Click Add Entry again
+
+Set the name to be "BOOST_LIBRARYDIR" without quotations and change the file type to path
+
+The path should be set to P:/boost_1_60/lib32-msvc-14.0 if you are using the pre-compiled binaries
+
+Click configure, you should not get any errors. Click generate and you should get Generating done.
+
+You can close cmake at this time. Navigate to the netcpplib\build directory and open up the CPP-NETLIB.sln file
+
+Find the project that is cppnetlib-uri and right click->properties and goto C/C++ then Code Generation and change it from /MD to /MT if you are on release or /MTd if you are on debugging.
+
+Now copy over the binary files from the cef release package to the /bin folder of AnvilOnline. Build AnvilClient and copy the final .dll over to the GameRoot/bin directory
+
+Use AnvilLauncher to launch AnvilOnline with SkipUpdate setting set to True.
