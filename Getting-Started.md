@@ -82,6 +82,9 @@ You can close cmake at this time. Navigate to the netcpplib\build directory and 
 
 Find the project that is cppnetlib-uri and right click->properties and goto C/C++ then Code Generation and change it from /MD to /MT if you are on release or /MTd if you are on debugging.
 
+### Statically compile cpprestsdk
+[External Link for Statically Compiling the Microsoft CppRestSdk](https://katyscode.wordpress.com/2014/04/01/how-to-statically-link-the-c-rest-sdk-casablanca/)
+
 ### Finishing Touches
 
 Now copy over the binary files from the cef release package to the /bin folder of AnvilOnline. Build AnvilClient and copy the final .dll over to the GameRoot/bin directory
