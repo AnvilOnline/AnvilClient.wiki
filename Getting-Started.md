@@ -8,6 +8,7 @@ In order to speed up the process, here are links to all of the websites for the 
 * You will need to download all CEF 3.2526.1366.g8617e7c (79MB), Debug Symbols (144MB), Release Symbols (128MB)
 * [CPP-NetLib](http://cpp-netlib.org/)
 * [CMake](https://cmake.org/download/)
+* [Microsofts CppRestSDK](https://github.com/Microsoft/cpprestsdk)
 
 Extract these to a directory of your choice for these examples the directories are listed below as an example, you will have to change the directory most likely in your case.
 
@@ -15,6 +16,7 @@ Extract these to a directory of your choice for these examples the directories a
 2. P:\cef3
 3. P:\netcpplib
 4. P:\cmake
+5. P:\cpprestsdk
 
 ## Development Environment
 Before we begin compiling, we should get a few environment variables set up. You can either do this via a batch script or via the gui. We will cover both.
@@ -42,6 +44,8 @@ In windows if you would like these environment variables to be set for your user
 * Variable: CEF3_DIR Value: P:\cef3\cef_binary_3.2526.1366.g8617e7c_windows32
 
 * Variable: CPPNETLIB_DIR Value: P:\netcpplib
+
+* Variable: CPPRESTSDK_DIR Value: P:\cpprestsdk
 
 ## Compiling the dependencies
 Run cmake-gui and it should have two text boxes near the top, one for location of source code, and output for build.
